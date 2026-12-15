@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 28" color="#126451">
+  <g id="sy-paw" fill="currentColor">
+    <ellipse cx="4" cy="11" rx="2.65" ry="3.8" transform="rotate(-29 4 11)"/><ellipse cx="10.4" cy="5.3" rx="2.9" ry="4.1" transform="rotate(-9 10.4 5.3)"/><ellipse cx="18.1" cy="5.1" rx="2.85" ry="4.05" transform="rotate(10 18.1 5.1)"/><ellipse cx="24.2" cy="11" rx="2.6" ry="3.8" transform="rotate(30 24.2 11)"/>
+    <path d="M14 11C10 11 9 14 6 17S4 25 9 24Q14 22 19 24C24 25 26 20 22 17S18 11 14 11Z"/>
+  </g>
+</svg>
